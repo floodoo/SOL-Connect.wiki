@@ -1,1 +1,1 @@
-<i>Created by <a href="https://github.com/floodoo">floodoo</a> & <a href="https://github.com/DevKevYT">DevKevYT</a></i>
+<i>App Created by <a href="https://github.com/floodoo">floodoo</a> & <a href="https://github.com/DevKevYT">DevKevYT</a></i>
