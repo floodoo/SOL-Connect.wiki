@@ -4,8 +4,8 @@
   - Stundenplan
   - Phasierung Laden
   - Fehlercodes
-- **[API](https://github.com/floodoo/untis_phasierung/wiki/Untis-API---%C3%9Cbersicht)**
-  - Untis API
+- **API**
+  - [Untis API](https://github.com/floodoo/untis_phasierung/wiki/Untis-API---%C3%9Cbersicht)
     - JSON RPC
     - Web API
   - Excel Server
