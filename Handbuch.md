@@ -14,3 +14,22 @@ erlauben musst, Apps aus unbekannten Quellen zu installieren, da sie nicht aus d
 
 ## Mac OS Installation
 Nach dem Download der dmg führst du diese erstmal aus. Es wird sich ein Fenster öffnen, indem du die App in den Applications Ordner schieben kannst. Nachdem dies gemacht wurde, kannst du entweder in den Applications Ordner gehen und die App dort ausführen oder die App über Spotlight suchen. 
+
+# Login
+Nach dem ersten Starten der App erscheint ein Login Fenster welches dich auffordert deine Benutzerdaten einzugeben.
+
+[bild]
+
+Die einzugebenen Benutzerdaten sind identisch mit denen in WebUntus oder der Untis App.
+Wenn du diese nicht kennst, ist es dir nicht möglich die App zu nutzen.
+
+## Benutzername
+Der Benutzername ist der Name deines WebUntis Konto unter der Domäne "hepta.webuntis.com".
+Üblicherweise setzt sich der Benutzername aus den ersten 3 Buchstaben des Nachnames und den ersten zwei des Vornahmens zusammen.
+Hinzu kommt der Bereich und der Jahrgang getrennt mit einem "." vom Vor und Nachnamen.<br>
+### Beispiel: 
+Max Mustermann, bsfi 21<br>
+-> Benutzername: musma.bsfi21
+
+## Passwort
+Das Passwort deines Untis Kontos. Hier kann ich dir leider nicht weiterhelfen.
