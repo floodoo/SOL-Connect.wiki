@@ -14,14 +14,19 @@ erlauben musst, Apps aus unbekannten Quellen zu installieren, da sie nicht aus d
 
 ## Mac OS Installation
 Nach dem Download der dmg führst du diese erstmal aus. Es wird sich ein Fenster öffnen, indem du die App in den Applications Ordner schieben kannst. Nachdem dies gemacht wurde, kannst du entweder in den Applications Ordner gehen und die App dort ausführen oder die App über Spotlight suchen. 
+<br>
+<br>
+___
+<br>
 
 # Login
 Nach dem ersten Starten der App erscheint ein Login Fenster welches dich auffordert deine Benutzerdaten einzugeben.
 
-[bild]
+<img src="https://github.com/floodoo/untis_phasierung/blob/main/assets/images/wiki/login.jpg" alt="Login Screen" width="300" height="300">
 
-Die einzugebenen Benutzerdaten sind identisch mit denen in WebUntus oder der Untis App.
-Wenn du diese nicht kennst, ist es dir nicht möglich die App zu nutzen.
+Die ein zugebenen Benutzerdaten sind identisch mit denen in WebUntus oder der Untis App.
+Wenn du diese nicht kennst, ist es dir nicht möglich die App zu nutzen.<br>
+Nach einmaligen erfolgreichen einloggen wirst du beim nächsten Starten der App automatisch angemeldet bis zu dich manuell ausloggst.
 
 ## Benutzername
 Der Benutzername ist der Name deines WebUntis Konto unter der Domäne "hepta.webuntis.com".
