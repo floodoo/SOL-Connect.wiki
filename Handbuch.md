@@ -14,6 +14,16 @@ erlauben musst, Apps aus unbekannten Quellen zu installieren, da sie nicht aus d
 
 ## Mac OS Installation
 Nach dem Download der dmg führst du diese erstmal aus. Es wird sich ein Fenster öffnen, indem du die App in den Applications Ordner schieben kannst. Nachdem dies gemacht wurde, kannst du entweder in den Applications Ordner gehen und die App dort ausführen oder die App über Spotlight suchen. 
+
+## Windows Installation
+Nach dem Download der `untis_phasierung_installer.exe` Datei führst du sie aus. Es kann sein dass der Virenschutz anschlägt, da diese Datei nicht bekannt ist.
+
+Es öffnet sich ein Installer der den Ordner `UntisPhasierung` auf deinem Desktop erstellt. 
+<p align="center">
+<img src="https://github.com/floodoo/untis_phasierung/blob/main/assets/images/wiki/windowsSetup.png" alt="Login Screen" width="400">
+</div>
+
+Darin findest du die Datei `untis_phasierung.exe`. Diese kannst du direkt ausführen. Natürlich kannst du auch eine Desktopverknüpfung erstellen.
 <br>
 <br>
 ___
