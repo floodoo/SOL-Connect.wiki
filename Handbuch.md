@@ -22,7 +22,9 @@ ___
 # Login
 Nach dem ersten Starten der App erscheint ein Login Fenster welches dich auffordert deine Benutzerdaten einzugeben.
 
+<p align="center">
 <img src="https://github.com/floodoo/untis_phasierung/blob/main/assets/images/wiki/login.jpg" alt="Login Screen" width="300" height="300">
+</div>
 
 Die ein zugebenen Benutzerdaten sind identisch mit denen in WebUntus oder der Untis App.
 Wenn du diese nicht kennst, ist es dir nicht möglich die App zu nutzen.<br>
