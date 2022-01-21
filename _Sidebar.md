@@ -1,6 +1,6 @@
 ## Handbuch
 - [Installation](https://github.com/floodoo/untis_phasierung/wiki#installation)
-- [Login](https://github.com/floodoo/untis_phasierung/wiki/Handbuch#login)
+- [Login](https://github.com/floodoo/untis_phasierung/wiki#login)
 - Stundenplan
 - Phasierung Laden
 - Fehlercodes
