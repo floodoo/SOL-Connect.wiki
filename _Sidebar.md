@@ -9,7 +9,7 @@
 ## API
 - [Untis Datenschutzerklärung](https://www.untis.at/en/privacy-policy)
 - [Untis API](https://github.com/floodoo/untis_phasierung/wiki/Untis-API---%C3%9Cbersicht)
-  - [JSON RPC](https://github.com/floodoo/untis_phasierung/wiki/Was-ist-JSON-RPC%3F)
+  - [JSON RPC](https://github.com/floodoo/SOL-Connect/wiki/Untis-API---%C3%9Cbersicht#jsonrpc-basics)
     - Umsetzung
     - Methoden
   - Web API
