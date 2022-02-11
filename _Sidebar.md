@@ -5,7 +5,7 @@
 - Phasierung Laden
 - Fehlercodes
 - Für Lehrer
- - Phasierung bereitstellen
+  - Phasierung bereitstellen
 ## API
 - [Untis Datenschutzerklärung](https://www.untis.at/en/privacy-policy)
 - [Untis API](https://github.com/floodoo/untis_phasierung/wiki/Untis-API---%C3%9Cbersicht)
