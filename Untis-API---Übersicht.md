@@ -60,4 +60,11 @@ Beispiel einer Serverantwort:
 }
 ```
 
-Wie JSONRPC konkret in der App benutzt wird und welche Methoden es gibt, erfährst du hier
+Wie JSONRPC konkret in der App benutzt wird und welche Methoden es gibt, erfährst du jetzt
+
+# Umsetzung
+
+Dieses Projekt ist open Source. Das bedeutet du und jeder andere darf sich den Code anschauen.
+In diesem Abschnitt möchte ich dir zeigen, wie das JSON RPC 2.0 Protokoll in die SOL-Connect App eingebaut wurde.
+
+
