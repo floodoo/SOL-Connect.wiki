@@ -13,7 +13,7 @@ Die App benutzt insgesamt zwei verschiedene Varianten API anfragen zu stellen:
 * Einfacher HTTP Client
 
 Beide Methoden sind in einem Weiteren Kapitel beschrieben
-Alle lassen sich mit einem einfachen HTTP socket zu realisieren.
+Alle lassen sich mit einem einfachen TCP socket zu realisieren.
 
 In diesem Kapitel wird erläutert, wie man die API nutzen kann um einfache bis komplexere Abfragen zu stellen.
 Anzumerken ist auch dass durch die mangelnde Dokumentation diese "Ersatz Dokumentation" keineswegs als vollständig zu betrachten ist.
